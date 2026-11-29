@@ -1,3 +1,8 @@
+# Reflection Questions:
+# 1.) A Boolean keeps the rows that meet a certain condition, like only returning rows when the reigon being asked for is South.
+# 2.) df["revenue"] returns a single column while df[["revenue]] returns a data frame or a table containing one column.
+# 3.) Because pandas automates the data with code so it is faster, repeatable, and is so much easier to use when working with large data sets rather than doing things manually.
+
 # --- Exercise 1 ---
 import pandas as pd
 
