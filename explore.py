@@ -9,3 +9,9 @@ print(df.columns.tolist())
 print(df.dtypes)
 
 # --- Exercise 2 ---
+south = df[df['region'] == 'South']
+
+print(len(south))
+print(south.head())
+
+# --- Exercise 3 ---
